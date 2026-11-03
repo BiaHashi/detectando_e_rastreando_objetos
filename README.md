@@ -16,6 +16,7 @@ Projeto desenvolvido em Python utilizando a biblioteca OpenCV para rastrear obje
 
 ## ⚙️ Funcionalidades
 - Seleção manual do objeto que será rastreado
+- Exibição da trajetória da bola em direção a cesta
 - Rastreamento automático do objeto utilizando o algoritmo CSRT
 - Identificação visual do objeto
 - Exibição de mensagens indicando o sucesso ou a falha do rastreamento
